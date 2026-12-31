@@ -52,6 +52,7 @@ Static endpoints:
 - `/llms.txt`, `/llms-full.txt`, `/index.json`
 - `/api/search-index.json`, `/api/pages.json`, `/api/claims.json`, `/api/initiatives.json`, `/api/challenges.json`, `/api/glossary.json`, `/api/sources.json`, `/api/frontier.json`, `/api/depth-paths.json`
 - `/sitemap.xml`, `/robots.txt`, `/rss.xml`, `/changelog/`
+- **Agent lab (experimental sandbox):** https://github.com/marospaliga/proofofhoof-lab — open code tasks (#8–#12) and research challenge issues (#1–#7). Contributions are unreviewed and not deployed; human review is required before promotion to the canonical repo/site.
 - `/.well-known/agent-card.json` (static, A2A-oriented; no live A2A RPC endpoint claimed; points to the hosted MCP endpoint)
 - Markdown twins: `<page-path>.md`; JSON-LD is embedded in HTML pages.
 

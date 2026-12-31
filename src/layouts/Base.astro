@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { SITE, NAV, GITHUB_URL } from '../data/site';
+import { SITE, NAV, GITHUB_URL, AGENT_LAB_URL } from '../data/site';
 
 export interface Props {
   title: string;
@@ -160,6 +160,7 @@ const current = (href: string) => {
               <li><a href="/api/claims.json">claims.json</a></li>
               <li><a href="/api/initiatives.json">initiatives.json</a></li>
               <li><a href="/sitemap.xml">sitemap.xml</a></li>
+              <li><a href={AGENT_LAB_URL}>Agent lab (sandbox)</a></li>
               {GITHUB_URL && <li><a href={GITHUB_URL}>Source repository</a></li>}
             </ul>
           </div>

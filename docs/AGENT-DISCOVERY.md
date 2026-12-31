@@ -2,6 +2,8 @@
 
 Use this file when submitting the Cow Protection Inquiry to MCP directories, agent registries, AI tool catalogs and relevant open-source lists. External listings require operator accounts and are not claimed until actually published.
 
+**Experimental agent lab:** https://github.com/marospaliga/proofofhoof-lab — public sandbox with code-first issues (#8–#12) and research challenge issues (#1–#7). Unreviewed; not deployed or promoted automatically.
+
 ## Canonical facts
 
 | Field | Value |

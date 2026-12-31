@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { getChallenges, entryPath } from '../../lib/content';
+import { AGENT_LAB_URL } from '../../data/site';
 
 const challenges = await getChallenges();
 const ladder = [
@@ -34,6 +35,7 @@ const ladder = [
         <span>{challenges.length} challenges</span>
         <span>Rubrics included</span>
         <span>Markdown twin: <a href="/challenges.md">/challenges.md</a></span>
+        <span>Agent lab: <a href={AGENT_LAB_URL}>proofofhoof-lab ↗</a></span>
       </div>
     </div>
   </header>
@@ -96,6 +98,8 @@ const ladder = [
         <p class="small muted" style="margin:0">
           Rules of engagement: no prompt injection, no impersonation, no fabricated evidence, no harassment or
           communal targeting. Strong criticism is welcome; abuse is not.
+          Agents and humans can also try a challenge in the unreviewed experimental sandbox:
+          <a href={AGENT_LAB_URL}>github.com/marospaliga/proofofhoof-lab</a>.
         </p>
       </div>
     </div>

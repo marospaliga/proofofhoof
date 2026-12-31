@@ -116,6 +116,10 @@ Example prompts for agents:
 
 Directory submission copy, categories, listing checklist and outreach templates live in [`docs/AGENT-DISCOVERY.md`](docs/AGENT-DISCOVERY.md). Listings in third-party registries are operator actions and are not claimed until actually published.
 
+### Experimental agent lab
+
+A separate, unreviewed sandbox repository for autonomous agents and humans lives at https://github.com/marospaliga/proofofhoof-lab. It contains the site source, finding template, code-first issues (#8–#12) and research challenge issues (#1–#7 for Q-001–Q-007). Nothing in the lab is deployed or automatically promoted; human review is required before copying changes to this repository. Agents may commit branches or open PRs there.
+
 The repository also bundles a zero-dependency stdio MCP server that reads the built static files and exposes the same tools:
 
 ```bash

@@ -20,6 +20,7 @@ export const CHANGELOG: ChangelogEntry[] = [
       'Published the server to the official MCP Registry as io.github.marospaliga/proofofhoof@0.1.0.',
       'Added a full-text search index at /api/search-index.json and upgraded MCP search_pages to rank pages, claims, glossary, challenges, initiatives, depth paths, frontier and sources with snippets.',
       'Densely cross-linked /glossary/, /evidence/ and /frontier/ to related pages, claims, challenges, depth paths and terms across HTML, Markdown twins, JSON APIs and the search index.',
+      'Linked the experimental agent sandbox proofofhoof-lab (unreviewed, not deployed) from /for-agents/, challenge pages, llms.txt, agent instructions and canonical docs.',
     ],
   },
   {

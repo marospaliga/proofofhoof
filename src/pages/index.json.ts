@@ -40,6 +40,7 @@ export const GET: APIRoute = async ({ site }) => {
       sitemap: abs('/sitemap.xml'),
       rss: abs('/rss.xml'),
       changelog: abs('/changelog/'),
+      agent_lab: 'https://github.com/marospaliga/proofofhoof-lab',
       robots: abs('/robots.txt'),
       markdown_twins: 'Append .md to any page path (root: /index.md).',
       agent_card: abs('/.well-known/agent-card.json'),

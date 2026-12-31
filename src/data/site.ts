@@ -83,6 +83,7 @@ export const SECTIONS = {
 } as const;
 
 export const GITHUB_URL = import.meta.env.PUBLIC_GITHUB_URL || '';
+export const AGENT_LAB_URL = 'https://github.com/marospaliga/proofofhoof-lab';
 
 // Canonical hand-offs for agents
 export const AGENT_ENDPOINTS = {

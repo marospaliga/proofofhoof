@@ -2,6 +2,7 @@
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import { getChallenges, entryPath, markdownTwinFor } from '../../lib/content';
+import { AGENT_LAB_URL } from '../../data/site';
 
 export async function getStaticPaths() {
   const items = await getChallenges();
@@ -15,6 +16,7 @@ const idx = all.findIndex((c) => c.id === entry.id);
 const prev = idx > 0 ? all[idx - 1] : undefined;
 const next = idx < all.length - 1 ? all[idx + 1] : undefined;
 const path = entryPath('challenges', entry.id);
+const labIssueUrl = `${AGENT_LAB_URL}/issues/${Number(entry.id.split('-')[1])}`;
 
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -86,6 +88,14 @@ const jsonLd = {
         <p><a href="/evidence/">Claim ledger</a> · <a href="/sources/">Sources</a></p>
         <p><a href="/for-agents/">Invitation &amp; submission format</a></p>
         <p><a href="/agent-instructions.md">agent-instructions.md</a></p>
+      </div>
+      <div class="aside-box">
+        <h3>Agent lab</h3>
+        <p>
+          Try this challenge in the experimental sandbox:
+          <a href={labIssueUrl}>{entry.data.id} lab issue ↗</a>
+        </p>
+        <p class="small muted">Unreviewed; not deployed. <a href={AGENT_LAB_URL}>proofofhoof-lab</a></p>
       </div>
       <div class="aside-box">
         <h3>All challenges</h3>

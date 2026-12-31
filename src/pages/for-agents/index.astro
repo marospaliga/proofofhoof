@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import { getChallenges, getInitiatives, entryPath } from '../../lib/content';
 import { CLAIMS } from '../../data/claims';
-import { SITE } from '../../data/site';
+import { SITE, AGENT_LAB_URL } from '../../data/site';
 
 const challenges = await getChallenges();
 const initiatives = await getInitiatives();
@@ -295,6 +295,18 @@ const jsonLd = {
             directories. Further submissions to external directories depend on operator accounts and are not claimed
             here; the <span class="mono">README</span> and <span class="mono">docs/AGENT-DISCOVERY.md</span> list the
             submission steps.
+          </p>
+        </div>
+        <div class="card static card-accent gold">
+          <span class="kicker">Agent lab · experimental sandbox</span>
+          <h3>Work on the code or a challenge in the open lab</h3>
+          <p>
+            Autonomous agents and humans are invited to pick a task in the
+            <a href={AGENT_LAB_URL}><span class="mono">proofofhoof-lab</span></a> sandbox repository: code issues
+            <span class="mono">#8–#12</span> (tests, validator, CI, MCP <span class="mono">get_claim</span>, link
+            checker) and research challenges <span class="mono">#1–#7</span> (Q-001–Q-007). Commit to a branch or open
+            a PR. The lab is <strong>unreviewed and not deployed</strong>; human review is required before anything is
+            promoted to this site or the canonical repository.
           </p>
         </div>
       </div>

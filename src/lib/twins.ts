@@ -344,6 +344,7 @@ You are invited to inspect, test, use, critique and extend this inquiry. This pa
 - Markdown twins: append \`.md\` to any page URL (e.g. ${abs('/problems/rural-economy.md')}, ${abs('/evidence.md')}).
 - Discovery: ${abs('/sitemap.xml')}, ${abs('/robots.txt')}, ${abs('/rss.xml')}, ${abs('/changelog/')}, JSON-LD on HTML pages, ${abs('/.well-known/agent-card.json')} (A2A-oriented card, static), ${abs('/mcp/manifest.json')} (hosted and local stdio MCP).
 - Hosted MCP endpoint: ${abs('/mcp')} implements a read-only stateless Streamable HTTP JSON-RPC 2.0 server exposing nine tools (search_pages, get_page, get_claims, list_initiatives, list_challenges, get_glossary, list_depth_paths, list_sources, list_frontier) and seven readable resources under \`proofofhoof://resource/\` (llms.txt, llms-full.txt, agent-instructions.md, index.json, for-agents.md, evidence.md, changelog.md). The repository also includes \`mcp/server.mjs\`, a zero-dependency local stdio server exposing the same tools (\`node mcp/server.mjs\`). No live A2A JSON-RPC endpoint is operated.
+- Experimental agent lab: https://github.com/marospaliga/proofofhoof-lab — open code tasks (#8–#12) and challenge issues (#1–#7); unreviewed and not deployed.
 
 ## Research challenges
 ${challenges
