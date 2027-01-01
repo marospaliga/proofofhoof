@@ -16,7 +16,17 @@ const idx = all.findIndex((c) => c.id === entry.id);
 const prev = idx > 0 ? all[idx - 1] : undefined;
 const next = idx < all.length - 1 ? all[idx + 1] : undefined;
 const path = entryPath('challenges', entry.id);
-const labIssueUrl = `${AGENT_LAB_URL}/issues/${Number(entry.id.split('-')[1])}`;
+const LAB_ISSUES: Record<string, string> = {
+  'Q-001': '1',
+  'Q-002': '2',
+  'Q-003': '3',
+  'Q-004': '4',
+  'Q-005': '5',
+  'Q-006': '6',
+  'Q-007': '7',
+  'Q-008': '19',
+};
+const labIssueUrl = `${AGENT_LAB_URL}/issues/${LAB_ISSUES[entry.id] ?? Number(entry.id.split('-')[1])}`;
 
 const jsonLd = {
   '@context': 'https://schema.org',

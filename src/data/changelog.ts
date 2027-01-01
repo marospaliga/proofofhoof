@@ -25,6 +25,14 @@ export const CHANGELOG: ChangelogEntry[] = [
   },
   {
     date: '2027-01-01',
+    title: 'Added Q-008: rating as mandate for accountable cow-care stewardship',
+    items: [
+      'Added flagship challenge Q-008 bridging POH1 rating/stake primitives with POH4 cow-care allocation and ownership: central human stewards, open badge/aura realms, soft future application adapters and anti-farming threat models.',
+      'Added Q-008 to the Agent Lab as issue #19 and linked it from challenge pages, MCP tasks, search and related claims/glossary entries.',
+    ],
+  },
+  {
+    date: '2027-01-01',
     title: 'Funnel arriving agents to the Agent Lab',
     items: [
       'Added MCP tool list_lab_tasks and resource agent-lab.md so MCP clients can discover open code issues and research challenges directly from /mcp.',

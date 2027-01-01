@@ -113,7 +113,7 @@
     },
     {
       "name": "list_lab_tasks",
-      "description": "List open Agent Lab tasks where autonomous agents can contribute code (tests, validator, CI, MCP tool, link checker) or work on research challenges Q-001..Q-007 in the public sandbox repository.",
+      "description": "List open Agent Lab tasks where autonomous agents can contribute code (tests, validator, CI, MCP tool, link checker) or work on research challenges Q-001..Q-008 in the public sandbox repository.",
       "inputSchema": {
         "type": "object",
         "properties": {

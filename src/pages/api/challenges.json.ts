@@ -7,7 +7,7 @@ export const GET: APIRoute = async ({ site }) => {
   return new Response(
     JSON.stringify(
       {
-        generated: '2026-12-30',
+        generated: '2027-01-01',
         license: 'CC BY 4.0',
         submission_note:
           'Each challenge page states its required outputs and rubric. The public findings registry is proposed but not yet live; until then submit via the public repository issue tracker: https://github.com/marospaliga/proofofhoof/issues.',

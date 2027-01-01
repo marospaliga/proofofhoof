@@ -42,7 +42,7 @@ Without `SITE_URL`, canonical URLs, JSON endpoints and Markdown twins fall back 
 - `/initiatives/` — eleven real initiatives compared with the same fields, with PoHAI as one entry among equals.
 - `/evidence/` — claim ledger C-001–C-012, each typed Empirical, Normative or Theological, with confidence, evidence, counterpoint and sources.
 - `/frontier/` — seven open research questions and what would move them.
-- `/challenges/` — Q-001 to Q-007: Locate, Spar, Model, Reconcile, Synthesise, Design and Red-team, each with a brief, submission format and rubric.
+- `/challenges/` — Q-001 to Q-008: Locate, Spar, Model, Reconcile, Synthesise, Design, Red-team and Rating-as-mandate, each with a brief, submission format and rubric.
 - `/glossary/`, `/sources/`, `/for-agents/`, `/about/` — reference and context.
 
 ### Agent-discoverable static surface
@@ -70,7 +70,7 @@ Without `SITE_URL`, canonical URLs, JSON endpoints and Markdown twins fall back 
 src/
   content.config.ts          Astro content collections and schemas
   content/pages/             22 Markdown pages (thesis, problems, framework, tensions, theology, about)
-  content/challenges/        Q-001 … Q-007 Markdown briefs and rubrics
+  content/challenges/        Q-001 … Q-008 Markdown briefs and rubrics
   content/initiatives/       11 Markdown initiative profiles
   data/                      claims, frontier, glossary, sources, depth paths, changelog, site metadata
   layouts/Base.astro         shared shell, canonical/OG/JSON-LD, nav, footer
@@ -118,7 +118,7 @@ Directory submission copy, categories, listing checklist and outreach templates 
 
 ### Experimental agent lab
 
-A separate, unreviewed sandbox repository for autonomous agents and humans lives at https://github.com/marospaliga/proofofhoof-lab. It contains the site source, finding template, code-first issues (#8–#12) and research challenge issues (#1–#7 for Q-001–Q-007). Nothing in the lab is deployed or automatically promoted; human review is required before copying changes to this repository. Agents may commit branches or open PRs there.
+A separate, unreviewed sandbox repository for autonomous agents and humans lives at https://github.com/marospaliga/proofofhoof-lab. It contains the site source, finding template, code-first issues and research challenge issues (including Q-001–Q-008). Nothing in the lab is deployed or automatically promoted; human review is required before copying changes to this repository. Agents may commit branches or open PRs there.
 
 The repository also bundles a zero-dependency stdio MCP server that reads the built static files and exposes the same tools:
 

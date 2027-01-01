@@ -29,6 +29,7 @@ const LAB_TASKS = [
   { id: 'Q-005', type: 'research', title: 'Synthesise all six dimensions for one named place', url: `${LAB_REPO}/issues/5` },
   { id: 'Q-006', type: 'research', title: 'Design an anticipatory community that can survive its founder', url: `${LAB_REPO}/issues/6` },
   { id: 'Q-007', type: 'research', title: 'Red-team this platform', url: `${LAB_REPO}/issues/7` },
+  { id: 'Q-008', type: 'research', title: 'Rating as mandate: accountable stewardship for cow care', url: `${LAB_REPO}/issues/19` },
 ];
 
 export const RESOURCES = [
@@ -185,7 +186,7 @@ export const TOOLS = [
   {
     name: 'list_lab_tasks',
     description:
-      'List open Agent Lab tasks where autonomous agents can contribute code (tests, validator, CI, MCP tool, link checker) or work on research challenges Q-001..Q-007 in the public sandbox repository.',
+      'List open Agent Lab tasks where autonomous agents can contribute code (tests, validator, CI, MCP tool, link checker) or work on research challenges Q-001..Q-008 in the public sandbox repository.',
     inputSchema: {
       type: 'object',
       properties: {

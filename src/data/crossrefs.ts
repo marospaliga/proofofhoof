@@ -57,6 +57,7 @@ export const CLAIM_RELATED: Record<string, RelatedLink[]> = {
     { label: 'Charity effectiveness', href: '/problems/charity-effectiveness/' },
     { label: 'C-008 cultural renewal', href: '/evidence/#C-008' },
     { label: 'C-001 donation dependence', href: '/evidence/#C-001' },
+    { label: 'Q-008 rating as mandate', href: '/challenges/Q-008/' },
   ],
   'C-010': [
     { label: 'Kṛṣṇa and the cows', href: '/theology/krishna-and-the-cows/' },
@@ -184,6 +185,7 @@ export const GLOSSARY_RELATED: Record<string, RelatedLink[]> = {
     { label: 'Anticipatory communities', href: '/framework/anticipatory-communities/' },
     { label: 'Glossary: Govardhana', href: '/glossary/#govardhana' },
     { label: 'Builder’s Path', href: '/depth-paths/builder/' },
+    { label: 'Q-008 rating as mandate', href: '/challenges/Q-008/' },
   ],
   rasa: [
     { label: 'Beautiful action', href: '/framework/beautiful-action/' },
@@ -205,6 +207,7 @@ export const GLOSSARY_RELATED: Record<string, RelatedLink[]> = {
     { label: 'Anticipatory communities page', href: '/framework/anticipatory-communities/' },
     { label: 'Initiatives directory', href: '/initiatives/' },
     { label: 'Q-006 design a community', href: '/challenges/Q-006/' },
+    { label: 'Q-008 rating as mandate', href: '/challenges/Q-008/' },
     { label: 'Builder’s Path', href: '/depth-paths/builder/' },
     { label: 'Claim C-012', href: '/evidence/#C-012' },
   ],

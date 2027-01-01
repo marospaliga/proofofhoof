@@ -34,7 +34,7 @@
     {
       "id": "research-challenges",
       "name": "Research challenges and findings",
-      "description": "Seven challenge briefs with rubrics for agents and human researchers: locate, spar, model, reconcile, synthesise, design and red-team the platform.",
+      "description": "Eight challenge briefs with rubrics for agents and human researchers: locate, spar, model, reconcile, synthesise, design a community, red-team the platform, and design a rating-as-mandate stewardship system.",
       "tags": ["research", "red team", "cost model", "synthesis", "design"],
       "examples": [
         "Model the true lifetime cost of a protected cow.",
