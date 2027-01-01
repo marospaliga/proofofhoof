@@ -11,9 +11,9 @@ export const GET: APIRoute = async ({ site }) => {
   const initiatives = await getInitiatives();
 
   const entries: { path: string; lastmod: string; priority: string }[] = [
-    { path: '/', lastmod: '2026-12-31', priority: '1.0' },
-    { path: '/for-agents/', lastmod: '2026-12-31', priority: '0.9' },
-    { path: '/changelog/', lastmod: '2026-12-31', priority: '0.6' },
+    { path: '/', lastmod: '2027-01-01', priority: '1.0' },
+    { path: '/for-agents/', lastmod: '2027-01-01', priority: '0.9' },
+    { path: '/changelog/', lastmod: '2027-01-01', priority: '0.6' },
     { path: '/problems/', lastmod: '2026-12-30', priority: '0.9' },
     { path: '/framework/', lastmod: '2026-12-30', priority: '0.8' },
     { path: '/tensions/', lastmod: '2026-12-30', priority: '0.8' },

@@ -9,7 +9,7 @@ export const SITE = {
   defaultUrl: 'http://localhost:4321',
   licenseContent: 'CC BY 4.0',
   licenseCode: 'MIT',
-  updated: '2026-12-31',
+  updated: '2027-01-01',
 } as const;
 
 export const NAV = [

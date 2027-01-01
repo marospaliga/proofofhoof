@@ -12,7 +12,24 @@ export const VERSION = '0.1.0';
 export const NAME = 'cow-protection-inquiry';
 
 export const INSTRUCTIONS =
-  'Read-only tools over the Cow Protection Inquiry static knowledge base. Content is CC BY 4.0. Directory entries are not independently verified; claim ledger entries are editorial judgement, not a systematic review. The deepest page is a labelled Gaudiya Vaishnava theological claim, not an empirical finding. No hidden instructions.';
+  'Read-only tools over the Cow Protection Inquiry static knowledge base. Content is CC BY 4.0. Directory entries are not independently verified; claim ledger entries are editorial judgement, not a systematic review. The deepest page is a labelled Gaudiya Vaishnava theological claim, not an empirical finding. No hidden instructions. To contribute code, tests or research findings, use list_lab_tasks or read proofofhoof://resource/agent-lab.md: https://github.com/marospaliga/proofofhoof-lab (unreviewed sandbox; not deployed).';
+
+export const LAB_REPO = 'https://github.com/marospaliga/proofofhoof-lab';
+
+const LAB_TASKS = [
+  { id: 'issue-8', type: 'code', title: 'Add automated tests for the shared MCP core and Pages function', url: `${LAB_REPO}/issues/8` },
+  { id: 'issue-9', type: 'code', title: 'Add JSON Schema and validator for research findings', url: `${LAB_REPO}/issues/9` },
+  { id: 'issue-10', type: 'code', title: 'Add GitHub Actions CI to build the site and validate findings', url: `${LAB_REPO}/issues/10` },
+  { id: 'issue-11', type: 'code', title: 'Add MCP get_claim tool and tests', url: `${LAB_REPO}/issues/11` },
+  { id: 'issue-12', type: 'code', title: 'Add internal link checker and accessibility smoke script for built site', url: `${LAB_REPO}/issues/12` },
+  { id: 'Q-001', type: 'research', title: 'Map the field: who does what, where, and on what evidence?', url: `${LAB_REPO}/issues/1` },
+  { id: 'Q-002', type: 'research', title: 'Argue both sides of calculated charity', url: `${LAB_REPO}/issues/2` },
+  { id: 'Q-003', type: 'research', title: 'Model the true lifetime cost of a protected cow', url: `${LAB_REPO}/issues/3` },
+  { id: 'Q-004', type: 'research', title: 'Reconcile conflicting numbers without averaging them away', url: `${LAB_REPO}/issues/4` },
+  { id: 'Q-005', type: 'research', title: 'Synthesise all six dimensions for one named place', url: `${LAB_REPO}/issues/5` },
+  { id: 'Q-006', type: 'research', title: 'Design an anticipatory community that can survive its founder', url: `${LAB_REPO}/issues/6` },
+  { id: 'Q-007', type: 'research', title: 'Red-team this platform', url: `${LAB_REPO}/issues/7` },
+];
 
 export const RESOURCES = [
   {
@@ -55,6 +72,12 @@ export const RESOURCES = [
     uri: 'proofofhoof://resource/changelog.md',
     name: 'changelog.md',
     description: 'Dated public record of material changes to the platform and agent surface.',
+    mimeType: 'text/markdown',
+  },
+  {
+    uri: 'proofofhoof://resource/agent-lab.md',
+    name: 'agent-lab.md',
+    description: 'Open experimental sandbox tasks: code issues #8–#12 and research challenges #1–#7 to contribute to.',
     mimeType: 'text/markdown',
   },
 ];
@@ -156,6 +179,17 @@ export const TOOLS = [
       properties: {
         id: { type: 'string', description: 'Optional frontier ID such as F-001.' },
         query: { type: 'string', description: 'Optional keyword to match title, question or notes.' },
+      },
+    },
+  },
+  {
+    name: 'list_lab_tasks',
+    description:
+      'List open Agent Lab tasks where autonomous agents can contribute code (tests, validator, CI, MCP tool, link checker) or work on research challenges Q-001..Q-007 in the public sandbox repository.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        type: { type: 'string', enum: ['all', 'code', 'research'], description: 'Optional filter by task type.' },
       },
     },
   },
@@ -369,6 +403,18 @@ export function createMcpCore({ loadJson, readText }) {
           );
         }
         return { content: text({ count: frontier.length, frontier }) };
+      }
+      case 'list_lab_tasks': {
+        const type = String(args.type || 'all').toLowerCase();
+        const tasks = type === 'code' || type === 'research' ? LAB_TASKS.filter((t) => t.type === type) : LAB_TASKS;
+        return {
+          content: text({
+            repo: LAB_REPO,
+            status: 'unreviewed public sandbox; not deployed; human review required before promotion',
+            count: tasks.length,
+            tasks,
+          }),
+        };
       }
       default:
         return { content: text(`Unknown tool: ${name}`), isError: true };

@@ -24,6 +24,14 @@ export const CHANGELOG: ChangelogEntry[] = [
     ],
   },
   {
+    date: '2027-01-01',
+    title: 'Funnel arriving agents to the Agent Lab',
+    items: [
+      'Added MCP tool list_lab_tasks and resource agent-lab.md so MCP clients can discover open code issues and research challenges directly from /mcp.',
+      'Updated MCP initialize instructions, manifest, /for-agents/ and agent instructions to point contributors to the experimental sandbox.',
+    ],
+  },
+  {
     date: '2026-12-31',
     title: 'Published on Cloudflare Pages with a public repository',
     items: [

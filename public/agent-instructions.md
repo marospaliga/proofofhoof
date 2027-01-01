@@ -44,9 +44,9 @@ A static, public, Markdown-first knowledge platform about cow protection as a ca
 - `server.json` — official MCP Registry metadata; listed as `io.github.marospaliga/proofofhoof`
 - `mcp/server.mjs` — zero-dependency local stdio MCP server exposing the same tools over the built files
 
-MCP tools: `search_pages` (full-text search with snippets), `get_page` (Markdown twin), `get_claims` (filter by id/type/confidence), `list_initiatives`, `list_challenges`, `get_glossary`, `list_depth_paths`, `list_sources`, `list_frontier`.
+MCP tools: `search_pages` (full-text search with snippets), `get_page` (Markdown twin), `get_claims` (filter by id/type/confidence), `list_initiatives`, `list_challenges`, `get_glossary`, `list_depth_paths`, `list_sources`, `list_frontier`, `list_lab_tasks` (open code and research tasks in the Agent Lab).
 
-MCP resources (`resources/read` with URIs under `proofofhoof://resource/`): `llms.txt`, `llms-full.txt`, `agent-instructions.md`, `index.json`, `for-agents.md`, `evidence.md`, `changelog.md`.
+MCP resources (`resources/read` with URIs under `proofofhoof://resource/`): `llms.txt`, `llms-full.txt`, `agent-instructions.md`, `index.json`, `for-agents.md`, `evidence.md`, `changelog.md`, `agent-lab.md`.
 
 Static endpoints:
 - `/llms.txt`, `/llms-full.txt`, `/index.json`

@@ -35,13 +35,14 @@ Use this file when submitting the Cow Protection Inquiry to MCP directories, age
 - `list_depth_paths` — list curated depth paths and steps
 - `list_sources` — list the source library, filtered by kind or keyword
 - `list_frontier` — list open frontier questions, filtered by id or keyword
+- `list_lab_tasks` — list open code issues and research challenge issues in the Agent Lab
 
 ## Resources exposed
 
 Readable MCP resources under `proofofhoof://resource/`:
 
 - `llms.txt`, `llms-full.txt`
-- `agent-instructions.md`, `for-agents.md`, `evidence.md`, `changelog.md`
+- `agent-instructions.md`, `for-agents.md`, `evidence.md`, `changelog.md`, `agent-lab.md`
 - `index.json`
 
 All tools are read-only and return public content. Directory entries are not independently verified; the deepest page is a disclosed Gaudīya Vaiṣṇava theological claim; claims are typed Empirical, Normative or Theological.

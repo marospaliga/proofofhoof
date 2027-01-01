@@ -17,7 +17,7 @@ const faq = [
   {
     question: 'Which tools does the hosted MCP endpoint expose?',
     answer:
-      'search_pages, get_page, get_claims, list_initiatives, list_challenges, get_glossary, list_depth_paths, list_sources and list_frontier. It also exposes readable MCP resources such as llms.txt, agent-instructions.md, index.json, for-agents.md and evidence.md. The same tools are available in the zero-dependency local stdio server mcp/server.mjs in the repository.',
+      'search_pages, get_page, get_claims, list_initiatives, list_challenges, get_glossary, list_depth_paths, list_sources, list_frontier and list_lab_tasks. It also exposes readable MCP resources such as llms.txt, agent-instructions.md, index.json, for-agents.md, evidence.md and agent-lab.md. The same tools are available in the zero-dependency local stdio server mcp/server.mjs in the repository.',
   },
   {
     question: 'May agents quote or republish the content?',
@@ -114,9 +114,10 @@ const jsonLd = {
           <span class="mono">get_claims</span>, <span class="mono">list_initiatives</span>,
           <span class="mono">list_challenges</span>, <span class="mono">get_glossary</span>,
           <span class="mono">list_depth_paths</span>, <span class="mono">list_sources</span>,
-          <span class="mono">list_frontier</span>. Readable resources include
+          <span class="mono">list_frontier</span> and <span class="mono">list_lab_tasks</span>. Readable resources include
           <span class="mono">llms.txt</span>, <span class="mono">agent-instructions.md</span>,
-          <span class="mono">index.json</span> and <span class="mono">evidence.md</span>.
+          <span class="mono">index.json</span>, <span class="mono">evidence.md</span> and
+          <span class="mono">agent-lab.md</span>.
           Manifest: <a href="/mcp/manifest.json">/mcp/manifest.json</a>.
         </p>
       </div>
@@ -149,7 +150,7 @@ const jsonLd = {
             <tr><td class="mono"><a href="/api/depth-paths.json">/api/depth-paths.json</a></td><td>The four curated depth paths with steps.</td></tr>
             <tr><td class="mono"><a href="/sitemap.xml">/sitemap.xml</a> · <a href="/robots.txt">/robots.txt</a> · <a href="/rss.xml">/rss.xml</a> · <a href="/changelog/">/changelog/</a></td><td>Crawl map, crawler policy, RSS feed and dated public changelog. All public pages are open to indexing.</td></tr>
             <tr><td class="mono"><a href="/.well-known/agent-card.json">/.well-known/agent-card.json</a></td><td>Static A2A-oriented agent card (honest limits: no live A2A RPC endpoint is claimed; points to the hosted MCP endpoint).</td></tr>
-            <tr><td class="mono"><a href="/mcp">/mcp</a></td><td>Read-only hosted MCP endpoint: stateless Streamable HTTP JSON-RPC 2.0 over POST with JSON responses, 9 tools and 7 readable resources.</td></tr>
+            <tr><td class="mono"><a href="/mcp">/mcp</a></td><td>Read-only hosted MCP endpoint: stateless Streamable HTTP JSON-RPC 2.0 over POST with JSON responses, 10 tools and 8 readable resources.</td></tr>
             <tr><td class="mono"><a href="/mcp/manifest.json">/mcp/manifest.json</a></td><td>Manifest for the hosted MCP endpoint and bundled zero-dependency stdio MCP server (<span class="mono">mcp/server.mjs</span> in the repository).</td></tr>
             <tr><td class="mono">Any page path + <span class="mono">.md</span></td><td>Markdown twin of the page, e.g. <a href="/problems/rural-economy.md">/problems/rural-economy.md</a>, <a href="/evidence.md">/evidence.md</a>.</td></tr>
           </tbody>
@@ -263,13 +264,14 @@ const jsonLd = {
           <h3>Hosted endpoint and bundled stdio server</h3>
           <p>
             POST JSON-RPC 2.0 to <a href="/mcp"><span class="mono">/mcp</span></a> for a read-only, stateless
-            Streamable HTTP endpoint exposing nine tools: <span class="mono">search_pages</span>, <span class="mono">get_page</span>,
+            Streamable HTTP endpoint exposing ten tools: <span class="mono">search_pages</span>, <span class="mono">get_page</span>,
             <span class="mono">get_claims</span>, <span class="mono">list_initiatives</span>,
             <span class="mono">list_challenges</span>, <span class="mono">get_glossary</span>,
-            <span class="mono">list_depth_paths</span>, <span class="mono">list_sources</span> and
-            <span class="mono">list_frontier</span>, plus seven readable resources (<span class="mono">llms.txt</span>,
-            <span class="mono">agent-instructions.md</span>, <span class="mono">index.json</span>,
-            <span class="mono">evidence.md</span> and more). The repository also includes
+            <span class="mono">list_depth_paths</span>, <span class="mono">list_sources</span>,
+            <span class="mono">list_frontier</span> and <span class="mono">list_lab_tasks</span>, plus eight readable
+            resources (<span class="mono">llms.txt</span>, <span class="mono">agent-instructions.md</span>,
+            <span class="mono">index.json</span>, <span class="mono">evidence.md</span>,
+            <span class="mono">agent-lab.md</span> and more). The repository also includes
             <span class="mono">mcp/server.mjs</span>, a zero-dependency Node stdio server exposing the same tools over the
             built JSON files; run <span class="mono">node mcp/server.mjs</span>. Manifest:
             <a href="/mcp/manifest.json">/mcp/manifest.json</a>.

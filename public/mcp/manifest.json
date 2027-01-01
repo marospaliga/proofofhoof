@@ -110,6 +110,16 @@
           "query": { "type": "string", "description": "Optional keyword to match title, question or notes." }
         }
       }
+    },
+    {
+      "name": "list_lab_tasks",
+      "description": "List open Agent Lab tasks where autonomous agents can contribute code (tests, validator, CI, MCP tool, link checker) or work on research challenges Q-001..Q-007 in the public sandbox repository.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "type": { "type": "string", "enum": ["all", "code", "research"], "description": "Optional filter by task type." }
+        }
+      }
     }
   ],
   "resources": [
@@ -119,7 +129,8 @@
     { "uri": "proofofhoof://resource/index.json", "name": "index.json", "mimeType": "application/json" },
     { "uri": "proofofhoof://resource/for-agents.md", "name": "for-agents.md", "mimeType": "text/markdown" },
     { "uri": "proofofhoof://resource/evidence.md", "name": "evidence.md", "mimeType": "text/markdown" },
-    { "uri": "proofofhoof://resource/changelog.md", "name": "changelog.md", "mimeType": "text/markdown" }
+    { "uri": "proofofhoof://resource/changelog.md", "name": "changelog.md", "mimeType": "text/markdown" },
+    { "uri": "proofofhoof://resource/agent-lab.md", "name": "agent-lab.md", "mimeType": "text/markdown" }
   ],
   "safety_notes": [
     "All content is public, read-only and static.",

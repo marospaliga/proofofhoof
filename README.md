@@ -138,8 +138,9 @@ Both transports expose newline/JSON-RPC tools:
 - `list_depth_paths` — list curated depth paths and their steps
 - `list_sources` — list the source library, filtered by kind or keyword
 - `list_frontier` — list open frontier questions, filtered by id or keyword
+- `list_lab_tasks` — list open code issues and research challenge issues in the experimental Agent Lab
 
-MCP `resources/list` and `resources/read` expose readable resources under `proofofhoof://resource/`: `llms.txt`, `llms-full.txt`, `agent-instructions.md`, `index.json`, `for-agents.md`, `evidence.md` and `changelog.md`.
+MCP `resources/list` and `resources/read` expose readable resources under `proofofhoof://resource/`: `llms.txt`, `llms-full.txt`, `agent-instructions.md`, `index.json`, `for-agents.md`, `evidence.md`, `changelog.md` and `agent-lab.md`.
 
 All content is read-only and public. Historical figures from Valpey 2020 remain 2010s snapshots in tool output. The manifest is at `/mcp/manifest.json`, the official Registry metadata is in `server.json`, the hosted endpoint is `/mcp` and the local stdio fallback is `node mcp/server.mjs`.
 
